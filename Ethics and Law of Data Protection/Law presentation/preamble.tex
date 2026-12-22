@@ -1,0 +1,49 @@
+\usepackage[a4paper, landscape, margin=16mm, bottom=14mm, top=14mm]{geometry}
+\usepackage{fontspec}
+\usepackage[english, bidi=basic, provide=*]{babel}
+\babelprovide[import, onchar=ids fonts]{english}
+\babelfont{rm}{Noto Sans}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{hyperref}
+
+% Color Palette
+\definecolor{navy}{HTML}{0F2942}
+\definecolor{slate}{HTML}{334155}
+\definecolor{accent}{HTML}{0284C7}
+\definecolor{sky}{HTML}{7DD3FC}
+\definecolor{lightbg}{HTML}{F8FAFC}
+\definecolor{muted}{HTML}{64748B}
+\definecolor{bordergray}{HTML}{CBD5E1}
+
+% Global Layout Settings
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{8pt}
+
+% Presentation Metadata
+\newcommand{\totalslides}{14}
+\newcommand{\coursefooter}{Ethics and Law of Data Protection - Law | Anti-Doping \& GDPR}
+
+% Custom Slide Components
+\newcommand{\slideheader}[2]{%
+  {\LARGE\textbf{\textcolor{navy}{#1}}}\hfill{\normalsize\textbf{\textcolor{accent}{\mbox{#2}}}}\\[6pt]
+  \textcolor{navy}{\rule{\textwidth}{2.5pt}}\vspace{14pt}
+}
+
+\newcommand{\takeaway}[2]{%
+  \vspace{14pt}
+  \noindent\colorbox{lightbg}{%
+    \textcolor{accent}{\rule[-10pt]{4pt}{32pt}}\hspace{12pt}%
+    \parbox[c]{\dimexpr\textwidth-28pt\relax}{%
+      \vspace{6pt}\normalsize\textbf{\textcolor{navy}{#1}} #2\vspace{6pt}%
+    }%
+  }
+}
+
+\newcommand{\slidefooter}[1]{%
+  \vfill
+  \textcolor{bordergray}{\rule{\textwidth}{0.8pt}}\\[5pt]
+  {\small\textcolor{muted}{\coursefooter}\hfill\textcolor{muted}{Slide #1 of \totalslides}}
+}

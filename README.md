@@ -4,6 +4,7 @@ Projects and learning material of Msc Data Science @ UniVR
 
 ## Repo content
 
+- Ethics and Law of Data Protection: Law presentation slides in LaTeX
 - Programming: notes on Pandas and data analysis step by step
 - Statistical models: exercises
 
